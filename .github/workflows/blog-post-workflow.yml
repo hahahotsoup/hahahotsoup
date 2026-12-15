@@ -1,0 +1,25 @@
+name: Sync Teahouse RSS
+
+on:
+  schedule:
+    # 每 6 小时自动同步一次热汤茶馆 RSS
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme-with-blog:
+    name: Update README with latest blog posts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Pull latest posts from 热汤茶馆
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://blog.hotsouprealm.top/atom.xml"
+          max_post_count: 5
+          template: "- 📝 [$title]($url)$newline"
+          commit_message: "chore: sync latest posts from 热汤茶馆"

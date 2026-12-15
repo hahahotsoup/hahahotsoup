@@ -62,11 +62,11 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.bilibili.com/video/BV1bAGN6fEcm"><b>🚆 Create 机械动力自动报站 Mod</b></a>
+      <a href="https://github.com/hahahotsoup/trainannouncer"><b>🚆 trainannouncer · Create 自动报站 Mod</b></a>
       <br />
       <sub><i>「前者是消费，后者是创造」</i></sub>
       <br /><br />
-      从 Fabric MTR 迁往 NeoForge Create 后，为机械动力列车编写的到站自动报站模组
+      从 Fabric MTR 迁往 NeoForge Create 后，为机械动力列车编写的到站自动报站模组（<a href="https://www.bilibili.com/video/BV1bAGN6fEcm">B站演示</a>）
     </td>
     <td width="50%" valign="top">
       <a href="https://hotsouprealm.top"><b>🕯️ HotSoupRealm</b></a>
@@ -82,7 +82,6 @@
 
 ### 📜 茶馆近况 · Latest from Teahouse
 
-<!-- 搭配下方可选的 blog-post-workflow，可自动同步 atom.xml 的最新文章 -->
 <!-- BLOG-POST-LIST:START -->
 - 📝 [读不进去书的人，做了一个读书的软件](https://blog.hotsouprealm.top/读不进去书的人，做了一个读书的软件/)
 - 📝 [再见，MTR；你好，Create——我的列车从 Fabric 驶向了 NeoForge](https://blog.hotsouprealm.top/再见，MTR；你好，Create——我的列车从%20Fabric%20驶向了%20NeoForge/)
