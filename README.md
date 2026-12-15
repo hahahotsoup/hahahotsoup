@@ -36,8 +36,6 @@
 
 - 🌿 经营着一间叫 **[热汤茶馆](https://blog.hotsouprealm.top)** 的独立博客，聊聊人生哲学、心理学、社会观察和折腾记录
 - 🛠️ 偏爱「自己动手造东西」而不是只做消费者，把 AI 当成重新学会学习和创造的搭档
-- 📖 读不进去书，于是自己写了个帮人读书的软件；沉迷过轨道交通，给 Minecraft Create 写过火车报站 Mod
-- 🪶 个人信条：**凡需要判断的事，都交还给人**
 
 ---
 
@@ -45,13 +43,6 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/hahahotsoup/sipintui"><b>🍵 sipintui</b></a>
-      <br />
-      <sub><i>「一个读不进去书的人，做了一个读书的软件」</i></sub>
-      <br /><br />
-      面向信息过载者的 TUI RSS 沉浸阅读器，设计了每天固定五篇的「一天一碗」机制，支持全文抓取、版本追踪与本地隐私遥测（苏暖泉 Sumenia），AI 辅助理解但不替你决定价值
-    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/hahahotsoup/blog"><b>🌿 热汤茶馆 · Teahouse Theme</b></a>
       <br />
@@ -71,25 +62,14 @@
     <td width="50%" valign="top">
       <a href="https://hotsouprealm.top"><b>🕯️ HotSoupRealm</b></a>
       <br />
-      <sub><i>「心理自助 · 简明哲学 · 茶话会」</i></sub>
+      <sub><i>红白风的的个人主页</i></sub>
       <br /><br />
-      关于页与写作归档，记录青春期的困惑、实践过的阿德勒心理学与生活碎碎念（遵循 CC BY-NC-SA 4.0）
     </td>
   </tr>
 </table>
 
 ---
 
-### 📜 茶馆近况 · Latest from Teahouse
-
-<!-- BLOG-POST-LIST:START -->
-- 📝 [读不进去书的人，做了一个读书的软件](https://blog.hotsouprealm.top/读不进去书的人，做了一个读书的软件/)
-- 📝 [再见，MTR；你好，Create——我的列车从 Fabric 驶向了 NeoForge](https://blog.hotsouprealm.top/再见，MTR；你好，Create——我的列车从%20Fabric%20驶向了%20NeoForge/)
-- 📝 [杂鱼ai就是在不懂装懂喵——关于人工智能的立场一致性探讨](https://blog.hotsouprealm.top/杂鱼ai就是在不懂装懂喵——关于人工智能的立场一致性探讨/)
-- 📝 [茶馆的食用方式](https://blog.hotsouprealm.top/茶馆的食用方式/)
-<!-- BLOG-POST-LIST:END -->
-
----
 
 ### 🌲 折腾记录 · GitHub Stats
 
