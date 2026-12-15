@@ -24,19 +24,17 @@
   </a>
 </p>
 
-<sub>来我的小窝坐会吧，不会有人斥责你的 · 请脱下来自互联网的戾气 🍃</sub>
-
 </div>
 
 ---
 
-### 🍲 馆主名片 · About Me
+### 馆主名片 · About Me
 
 你好，我是 **hahahotsoup**，坐标威海，一名喜欢边想边造的高中生
 
 ---
 
-### 🏮 馆内陈列 · Featured Works
+### 馆内陈列 · Featured Works
 
 <table>
   <tr>
@@ -69,7 +67,7 @@
 ---
 
 
-### 🌲 折腾记录 · GitHub Stats
+### 折腾记录 · GitHub Stats
 
 <div align="center">
   <img height="155" src="https://github-readme-stats.vercel.app/api?username=hahahotsoup&show_icons=true&bg_color=0e1d16&title_color=9ec184&text_color=f3efe6&icon_color=dfb874&border_color=2b4d3e&border_radius=12&hide_rank=false" />
@@ -80,6 +78,6 @@
 
 <div align="center">
 
-<sub>愿下次相见，别来无恙 🍲 · hahahotsoup with &lt;3</sub>
+<sub>愿下次相见，别来无恙 · hahahotsoup with &lt;3</sub>
 
 </div>
