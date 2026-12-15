@@ -59,6 +59,7 @@
       <br /><br />
       从 Fabric MTR 迁往 NeoForge Create 后，为机械动力列车编写的到站自动报站模组（<a href="https://www.bilibili.com/video/BV1bAGN6fEcm">B站演示</a>）
     </td>
+  <tr> 
     <td width="50%" valign="top">
       <a href="https://hotsouprealm.top"><b>🕯️ HotSoupRealm</b></a>
       <br />
