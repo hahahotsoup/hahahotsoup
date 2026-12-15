@@ -1,7 +1,10 @@
 <div align="center">
 
-<!-- 顶部深林茶馆横幅（如需更精致的自定义 SVG，可替换为下方第 2 节的 banner.svg） -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e1d16,50:15281f,100:1f3b2e&height=190&section=header&text=%E7%83%AD%E6%B1%A4%E8%8C%B6%E9%A6%86&fontSize=44&fontColor=f3efe6&fontAlignY=38&desc=hahahotsoup%20%C2%B7%20Weihai%2C%20China%20%C2%B7%20%E8%A6%81%E4%B8%8D...%E8%BF%9B%E6%9D%A5%E5%96%9D%E6%9D%AF%E8%8C%B6%E5%98%9B&descAlignY=62&descColor=9ec184" width="100%" />
+<a href="https://blog.hotsouprealm.top">
+  <img src="./assets/hero-banner.jpg" alt="热汤茶馆" width="100%" />
+</a>
+
+<br />
 
 <p>
   <a href="https://blog.hotsouprealm.top">
