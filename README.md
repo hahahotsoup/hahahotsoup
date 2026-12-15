@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/RSS-Atom-dfb874?style=for-the-badge&labelColor=15281f&logo=rss&logoColor=dfb874" alt="RSS" />
   </a>
   <a href="https://space.bilibili.com/1714437150">
-    <img src="https://img.shields.io/badge/Bilibili-木锦汤菌-b9cf82?style=for-the-badge&labelColor=15281f&logo=bilibili&logoColor=b9cf82" alt="Bilibili" />
+    <img src="https://img.shields.io/badge/Bilibili-hahahotsoup-b9cf82?style=for-the-badge&labelColor=15281f&logo=bilibili&logoColor=b9cf82" alt="Bilibili" />
   </a>
   <a href="https://twitter.com/hahahotsoup">
     <img src="https://img.shields.io/badge/Twitter-@hahahotsoup-9ec184?style=for-the-badge&labelColor=15281f&logo=x&logoColor=9ec184" alt="Twitter" />
@@ -34,9 +34,6 @@
 
 你好，我是 **hahahotsoup**，坐标威海，一名喜欢边想边造的高中生
 
-- 🌿 经营着一间叫 **[热汤茶馆](https://blog.hotsouprealm.top)** 的独立博客，聊聊人生哲学、心理学、社会观察和折腾记录
-- 🛠️ 偏爱「自己动手造东西」而不是只做消费者，把 AI 当成重新学会学习和创造的搭档
-
 ---
 
 ### 🏮 馆内陈列 · Featured Works
@@ -44,7 +41,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hahahotsoup/blog"><b>🌿 热汤茶馆 · Teahouse Theme</b></a>
+      <a href="https://github.com/hahahotsoup/blog"><b>热汤茶馆</b></a>
       <br />
       <sub><i>「Sidebar-Free Editorial Journal Theme」</i></sub>
       <br /><br />
@@ -53,7 +50,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hahahotsoup/trainannouncer"><b>🚆 trainannouncer · Create 自动报站 Mod</b></a>
+      <a href="https://github.com/hahahotsoup/trainannouncer"><b>trainannouncer · Create 自动报站 Mod</b></a>
       <br />
       <sub><i>「前者是消费，后者是创造」</i></sub>
       <br /><br />
@@ -61,7 +58,7 @@
     </td>
   <tr> 
     <td width="50%" valign="top">
-      <a href="https://hotsouprealm.top"><b>🕯️ HotSoupRealm</b></a>
+      <a href="https://hotsouprealm.top"><b>HotSoupRealm</b></a>
       <br />
       <sub><i>红白风的的个人主页</i></sub>
       <br /><br />
