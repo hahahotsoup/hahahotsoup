@@ -19,9 +19,6 @@
   <a href="https://twitter.com/hahahotsoup">
     <img src="https://img.shields.io/badge/Twitter-@hahahotsoup-9ec184?style=for-the-badge&labelColor=15281f&logo=x&logoColor=9ec184" alt="Twitter" />
   </a>
-  <a href="mailto:hahahotsoup@foxmail.com">
-    <img src="https://img.shields.io/badge/Email-Foxmail-dfb874?style=for-the-badge&labelColor=15281f&logo=maildotru&logoColor=dfb874" alt="Email" />
-  </a>
 </p>
 
 </div>
