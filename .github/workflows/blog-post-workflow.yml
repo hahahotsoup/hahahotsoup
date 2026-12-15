@@ -20,6 +20,7 @@ jobs:
       - name: Pull latest posts from 热汤茶馆
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
+          gh_token: ${{ secrets.GITHUB_TOKEN }}
           feed_list: "https://blog.hotsouprealm.top/atom.xml"
           max_post_count: 5
           template: "- 📝 [$title]($url)$newline"
